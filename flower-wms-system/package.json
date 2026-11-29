@@ -152,7 +152,7 @@
   "devDependencies": {
     "@playwright/test": "^1.65.1",
     "@tailwindcss/postcss": "^4",
-    "@types/ali-oss": "^6.23.4",
+    "@types/ali-oss": "^6.23.5",
     "@types/bcryptjs": "^2.4.6",
     "@types/node": "^20",
     "@types/pg": "^8.23.1",
